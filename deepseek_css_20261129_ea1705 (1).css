@@ -1,0 +1,449 @@
+:root {
+    --bg-color: #0d0d0d;
+    --text-main: #e0e0e0;
+    --text-muted: #888888;
+    --accent-gold: #b89f7a;
+    --border-color: #2a2a2a;
+    --font-serif: 'Cormorant Garamond', serif;
+    --font-sans: 'Inter', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-family: var(--font-sans);
+    font-weight: 300;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    color: #ffffff;
+}
+
+h1 {
+    font-size: 4.5rem;
+    line-height: 1.1;
+    margin-bottom: 2rem;
+    letter-spacing: -0.02em;
+}
+
+h2 {
+    font-size: 2.8rem;
+    margin-bottom: 1.5rem;
+}
+
+h3 {
+    font-size: 1.8rem;
+}
+
+p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    max-width: 600px;
+}
+
+a {
+    color: var(--text-main);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-gold);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.section {
+    padding: 8rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.section-title {
+    font-family: var(--font-serif);
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    width: 40px;
+    height: 1px;
+    background-color: var(--accent-gold);
+}
+
+/* Header */
+header {
+    padding: 2rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.logo span {
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    color: var(--text-muted);
+    margin-left: 5px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+nav a {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    font-weight: 500;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 8rem 0 6rem;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 5.5rem;
+}
+
+.hero h1 span {
+    font-style: italic;
+    font-weight: 300;
+}
+
+.hero-subtitle {
+    font-size: 0.8rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--accent-gold);
+    margin-bottom: 2rem;
+    margin-top: 1rem;
+}
+
+.hero-desc {
+    margin: 0 auto 3rem;
+    text-align: center;
+    max-width: 500px;
+    font-size: 0.95rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    border: 1px solid var(--accent-gold);
+    color: var(--accent-gold);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--accent-gold);
+    color: var(--bg-color);
+}
+
+/* Manifesto */
+.manifesto-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+.manifesto-content p {
+    margin-bottom: 1.5rem;
+}
+
+.manifesto-quote {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    font-style: italic;
+    color: #ffffff;
+    border-left: 1px solid var(--accent-gold);
+    padding-left: 1.5rem;
+    margin: 2rem 0;
+}
+
+.manifesto-icons {
+    display: flex;
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+.icon-block {
+    text-align: center;
+}
+
+.icon-block svg {
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke: var(--accent-gold);
+    stroke-width: 1.5;
+    margin-bottom: 0.5rem;
+}
+
+.icon-block p {
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.manifesto-right-text {
+    text-align: right;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    color: var(--text-muted);
+    align-self: end;
+}
+
+/* Menu */
+.menu-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.menu-item {
+    border: 1px solid var(--border-color);
+    padding: 2.5rem;
+    transition: border-color 0.3s ease;
+}
+
+.menu-item:hover {
+    border-color: var(--accent-gold);
+}
+
+.menu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 1rem;
+}
+
+.menu-header h3 {
+    font-family: var(--font-serif);
+    font-size: 1.6rem;
+    color: #ffffff;
+}
+
+.price {
+    font-size: 0.9rem;
+    color: var(--accent-gold);
+}
+
+.menu-item p {
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+/* Architect */
+.architect-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.architect-img {
+    background-color: #1a1a1a;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.architect-img::before {
+    content: '';
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.architect-img h3 {
+    font-size: 2.5rem;
+    color: rgba(255,255,255,0.1);
+}
+
+.architect-content h3 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.architect-content p {
+    margin-bottom: 1.5rem;
+}
+
+.architect-quote {
+    font-family: var(--font-serif);
+    font-style: italic;
+    color: #ffffff;
+    font-size: 1.1rem;
+    margin-top: 2rem;
+}
+
+/* Form */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem 4rem;
+    margin-top: 3rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--border-color);
+    padding: 0.8rem 0;
+    color: #ffffff;
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus, 
+.form-group select:focus, 
+.form-group textarea:focus {
+    border-bottom-color: var(--accent-gold);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 40px;
+}
+
+.form-full-width {
+    grid-column: 1 / -1;
+}
+
+.btn-submit {
+    background: transparent;
+    border: 1px solid var(--accent-gold);
+    color: var(--accent-gold);
+    padding: 1rem 2.5rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: all 0.3s ease;
+}
+
+.btn-submit:hover {
+    background: var(--accent-gold);
+    color: var(--bg-color);
+}
+
+/* Footer */
+footer {
+    padding: 4rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.footer-left p {
+    margin-bottom: 0.2rem;
+}
+
+.footer-center {
+    text-align: center;
+}
+
+.footer-right {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.footer-right a {
+    color: var(--text-muted);
+}
+
+.footer-right a:hover {
+    color: var(--accent-gold);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    h1 { font-size: 3rem; }
+    .hero h1 { font-size: 3.5rem; }
+    .manifesto-grid, .menu-grid, .architect-grid, .form-grid {
+        grid-template-columns: 1fr;
+    }
+    .manifesto-right-text {
+        text-align: left;
+        margin-top: 2rem;
+    }
+    header {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    footer {
+        flex-direction: column;
+        gap: 2rem;
+        align-items: flex-start;
+    }
+    .footer-center {
+        text-align: left;
+    }
+}
